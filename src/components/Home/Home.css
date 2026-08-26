@@ -1,0 +1,508 @@
+#thehome{
+    overflow: visible;
+}
+
+#home-page{
+    background-image: url('https://cdn.pixabay.com/photo/2021/05/14/08/44/running-6252827_1280.jpg'),linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-blend-mode: overlay;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    position: sticky;
+    top: 0px;
+}
+
+#leyer{
+    padding-top: 4em;
+}
+
+#hContent h1{
+    max-width: 1128px;
+    text-align: center;
+    font-size: clamp(25px,6vw,66px);
+    line-height: clamp(1.2em, 6.5vw, 1.4em);
+    
+}
+#hContent p{
+    max-width: 590px;
+    text-align: center;
+    font-size: clamp(8px,2.9vw,20px);
+    color: rgba(255, 255, 255, 0.764);
+}
+
+@media screen and (max-width:712px) {
+    #thehome{
+        overflow: hidden;
+    }
+}
+
+
+/* sone */
+
+#hwcase{
+    background-color: var(--vyFlow);
+    padding: 1em 1em 1em 1em;
+    overflow: hidden;
+}
+
+#spartA {
+    flex-wrap: wrap;
+    margin: 5em auto;
+    gap: 40px;
+}
+
+#spartA{
+    display: flex;
+}
+
+#spartA #stext {
+    width: 88%;
+    font-size: 24px;
+    text-align: center;
+    color: #C1C1C1;
+}
+
+#counts {
+    display: flex;
+    width: 100%;
+    gap: clamp(20px, 5vw, 50px);
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#counts #fcount h1 {
+    font-size: 60px;
+    font-weight: 600;
+    color: var(--alFlow);
+}
+
+#counts #fcount h4 {
+    color: #C1C1C1;
+}
+
+
+@media (max-width: 1024px) {
+    #spartA {
+        padding: 0 2em 0 2em;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    #spartA #stext {
+        width: 100%;
+        font-size: 16px;
+    }
+    
+    #counts {
+        width: 100%;
+        justify-content: center;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+    
+    #counts #fcount {
+        align-items: center !important;
+        text-align: center;
+    }
+
+    #counts #fcount h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 640px) {
+    #counts #fcount h1 {
+        font-size: 36px;
+    }
+    
+    #spartA #stext {
+        font-size: 15px;
+    }
+}
+
+/* spartAend */
+
+
+
+
+
+
+
+#spartB{
+    margin: 56px auto;
+    max-width: 1152px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2.8em;
+}
+
+#spartB #div1{
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+}
+
+#div1 #imge{
+    display: flex;
+}
+
+#imge p:nth-child(1){
+    font-size: 42px;
+    color: var(--alFlow);
+}
+#imge p:nth-child(2){
+    font-size: 42px;
+    color: transparent;
+    -webkit-text-stroke: 1px var(--alFlow)
+}
+#imge p:nth-child(3){
+    font-size: 42px;
+    color: #ffffff8e;
+}
+
+#div1 img{
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+#spartB #div2{
+    padding-left: 5em;
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+}
+
+#div2 p:nth-child(1){
+    color: var(--alFlow);
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+#div2 p:nth-child(2){
+    color: white;
+    font-size: clamp(30px,5vw,44px);
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+hr{
+    border: none;
+    width: 8em;
+    height: 5px;
+    background-color: var(--alFlow);
+}
+
+#div2 h6{
+    color: #BBBBBB;
+    font-size: 16px;
+    letter-spacing: -0.8px;
+}
+
+
+/* Responsive layout for smaller screens */
+@media (max-width: 760px) {
+    #spartB{
+        flex-direction: column;
+    }
+    #spartB #div1{
+        width: 100%;
+    }
+
+    #div1 #imge:nth-child(2){
+        justify-content: center;
+    }
+
+    #go{
+        display: none;
+    }
+
+    #spartB #div2{
+        width: 100%;
+        padding: 0;
+        justify-content: space-evenly;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+#spartC {
+    margin: 10em auto;
+    max-width: 1152px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 2em;
+    /* background-color: yellowgreen; */
+}
+
+
+#spartC p{
+    margin: 10px 0;
+    color: var(--alFlow);
+    text-transform: uppercase;
+    font-size: clamp(5px,2vw,14px);
+}
+#spartC h1{
+    font-size: clamp(10px,4vw,41px);
+    color: white;
+    font-weight: 600;
+}
+
+
+@media (max-width: 768px) {
+    #spartC {
+        margin: 0em auto;
+        padding: 0;
+    }
+
+    #spartC #topt{
+        margin-bottom: 0px;
+    }
+
+    
+    #orbit{
+        flex-direction: column;
+        height: auto;
+        gap: 2em;
+    }
+    
+    #lrwrap{
+        width: 100%;
+        gap: 2em;
+    }
+
+    #lft{
+        width: 100%;
+        gap: 2em;
+    }
+    #lft #itm1,#itm2{
+        align-items: start;
+    }
+    #itm1,#itm2{
+        margin-left:0px ;
+    }
+
+    #mid{
+        width: 100%;
+        margin: 25px 0px;
+    }
+    #rth{
+        width: 100%;
+        gap: 2em;
+    }
+}
+
+
+#line {
+    margin: 10em auto;
+    max-width: 1152px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+#spartD {
+    margin: 10em auto;
+    max-width: 1152px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 2em;
+}
+
+#spartD h2{
+    text-align: center;
+    font-size: clamp(30px,5vw,48px);
+}
+
+
+/* sone */
+
+
+
+
+
+/* letest News */
+
+#news{
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1521px;
+    min-height: 100vh;
+    background-color: var(--vyFlow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 2em;
+}
+
+#news_cover{
+    width: 100%;
+    max-width: 1152px;
+    min-height: 100vh;
+    padding: 5em 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.8em;
+}
+
+#news #top{
+    width: 100%;
+    height: 14%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#news #top>h1{
+    font-size: clamp(30px,5vw,44px);
+    font-weight: 600;
+    color: white;
+}
+
+#news #btm{
+    width: 100%;
+    max-width: 1152px;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+#btm #cag{
+    width: 31%;
+    height: 380px;
+    padding: 1.8em;
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    justify-content: end;
+    align-items: start;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+}
+
+#btm #cag:nth-child(1){
+    background-image: url(https://cdn.pixabay.com/photo/2022/01/19/06/03/people-6948874_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#btm #cag:nth-child(2){
+    background-image: url(https://cdn.pixabay.com/photo/2024/09/14/11/52/woman-9046840_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#btm #cag:nth-child(3){
+    background-image: url(https://cdn.pixabay.com/photo/2023/05/11/21/23/sport-7987247_1280.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#black_sade{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 101%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.401);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+    transition: all, 0.2s;
+}
+#btm #cag:hover #black_sade{
+    top: 0;
+}
+
+#btm #cag p{
+    color: var(--alFlow);
+    z-index: 2;
+}
+
+#btm #cag h1{
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    z-index: 2;
+}
+
+#btm #cag button{
+    text-decoration: none;
+    color: var(--alFlow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    z-index: 2;
+}
+#btm #cag button>p{
+    font-size: 20px;
+    transform: rotate(90deg);
+    transition: all, 0.4s;
+}
+#btm #cag button:hover p{
+    transform: rotate(0deg);
+}
+
+@media screen and (max-width:1000px) {
+    #news #btm{
+        flex-direction: column;
+    }
+    #btm #cag{
+        width: 100%;
+        height: 290px;
+    }
+}
+
+@media screen and (max-width:495px) {
+    #news #top{
+        align-items: start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* letest News */
